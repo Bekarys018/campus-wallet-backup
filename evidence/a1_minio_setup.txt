@@ -1,0 +1,6 @@
+RUN_ID=CWFB-BEKARYS-RUN01
+S3_BUCKET=cwfb-bekarys-run01
+MinIO endpoint (host): http://localhost:9000
+MinIO console: http://localhost:9001
+Bucket versioning: Enabled
+Date: 2026-12-07 16:21 +05
