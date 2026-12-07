@@ -1,0 +1,19 @@
+{
+  "file": {
+    "file_id": "fd6350b6-df9f-4500-9250-34c896c503e3",
+    "run_id": "CWFB-BEKARYS-RUN01",
+    "owner_name": "student-a",
+    "original_name": "sample.txt",
+    "file_kind": "UPLOAD",
+    "transfer_id": null,
+    "sha256": "8afe828d93bdd61fb21c82b2365c4a8aa543be033966f7cba8b9c00986217e9b",
+    "size_bytes": 48,
+    "status": "BACKED_UP"
+  },
+  "backup_job": {
+    "status": "VERIFIED",
+    "worker_id": "worker-1",
+    "attempts": 1,
+    "last_error": null
+  }
+}

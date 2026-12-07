@@ -1,0 +1,2 @@
+backup-worker-1-1  | 2026-12-07 15:55:42,317 INFO starting worker=worker-1 run=CWFB-BEKARYS-RUN01
+backup-worker-1-1  | 2026-12-07 16:05:08,985 INFO backup verified file=fd6350b6-df9f-4500-9250-34c896c503e3 attempts=1
