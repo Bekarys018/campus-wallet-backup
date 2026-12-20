@@ -1,0 +1,5 @@
+ host | port | node_type | cloud  |   region    | zone  
+------+------+-----------+--------+-------------+-------
+ yb1  | 5433 | primary   | cloud1 | datacenter1 | rack1
+(1 row)
+
