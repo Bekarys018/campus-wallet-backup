@@ -133,3 +133,84 @@ Persistent Docker volumes are not backups. The three database containers on one 
 - You must understand and be able to modify every part of the submitted code.
 
 The source is syntax-checked reference code. Each student must run their own integration, recovery, failure, and deployment tests and submit actual results.
+
+## Final Implementation Results
+
+Run ID: `CWFB-BEKARYS-RUN01`
+
+| Stage | Result |
+|---|---|
+| B1 - Three-node YugabyteDB cluster | RF=3 |
+| B2 - Atomic wallet transactions | Passed |
+| B3 - Idempotency and concurrency | Passed |
+| B4 - Backup and restore integrity | Passed |
+| B5 - Worker failure and lease recovery | Passed |
+| B6 - Database failure and recovery | Partial success; see limitations |
+| B7 - Integration tests | 6/6 passed |
+| B8 - Application redeployment | Passed |
+
+### Final Database State
+
+- Accounts: 13
+- Total balance: 4370.00
+- Minimum account balance: 0.00
+- Transfers: 10
+- Ledger entries: 20
+- DEBIT entries: 10
+- CREDIT entries: 10
+- Total DEBIT: 206.00
+- Total CREDIT: 206.00
+- Duplicate idempotency keys: 0
+- File records: 18
+- Backup jobs: 18
+
+### Integration Test Results
+
+All six integration tests passed in 7.37 seconds:
+
+- API health
+- Wallet transfer and idempotency
+- Double-entry ledger
+- Insufficient balance rejection
+- Receipt backup
+- File loss and restore with SHA-256 verification
+
+New transfers return HTTP 201.
+Repeated requests with the same idempotency key return HTTP 200.
+
+### Redeployment Results
+
+The API and both backup workers were rebuilt and recreated.
+The database and MinIO containers remained running.
+
+Database record counts and total wallet balance were
+identical before and after redeployment.
+
+Result: PASS.
+
+### Known Limitations
+
+During database failure experiments, YugabyteDB encountered
+clock skew errors in the WSL2 environment.
+
+Database recovery and data persistence were demonstrated.
+However, uninterrupted availability during database node
+failure was not conclusively demonstrated.
+
+All three database nodes run on one physical host.
+This deployment does not provide host-level high availability.
+
+### Verified Local Test Procedure
+
+From the repository root:
+
+    source .venv/bin/activate
+    set -a
+    source .env
+    set +a
+    python -m pytest tests/test_integration.py -v
+
+The integration tests create additional test accounts,
+transfers and files. Database counts may increase after
+another test run.
+
