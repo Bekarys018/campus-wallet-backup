@@ -1,0 +1,30 @@
+===== yb1 =====
+Log file created at: 2026/12/20 20:24:39
+Current UTC time: 2026/12/20 20:24:39
+Running on machine: yb1
+Application fingerprint: version 2026.1.3.2 build 1 revision ac750ea80499783202963a9b2b02c15a3eb85fc5 build_type RELEASE built at 28 Nov 2026 04:33:47 UTC
+Node information: { hostname: 'yb1', rpc_ip: '172.19.0.4', webserver_ip: '172.19.0.4', uuid: 'd802beef7ac647b292499c7d3ac8b625' }
+Running duration (h:mm:ss): 0:16:20
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+F1220 20:24:39.821084 119747 hybrid_clock.cc:208] Too big clock skew is detected: 0.567s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000
+F1220 20:24:39.828119 119758 hybrid_clock.cc:208] Too big clock skew is detected: F1220 20:24:39.828130, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000119757 hybrid_clock.cc:208] Too big clock skew is detected: 0.545s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000F1220 20:24:39.828233 119756 hybrid_clock.cc:208] Too big clock skew is detected: 0.544s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000F1220 20:24:39.828387 119755 hybrid_clock.cc:208] Too big clock skew is detected: 0.544s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000
+===== yb2 =====
+Log file created at: 2026/12/20 20:24:39
+Current UTC time: 2026/12/20 20:24:39
+Running on machine: yb2
+Application fingerprint: version 2026.1.3.2 build 1 revision ac750ea80499783202963a9b2b02c15a3eb85fc5 build_type RELEASE built at 28 Nov 2026 04:33:47 UTC
+Node information: { hostname: 'yb2', rpc_ip: '172.19.0.7', webserver_ip: '172.19.0.7', uuid: 'deb31409301a4f01bc6a63b34708b331' }
+Running duration (h:mm:ss): 0:08:24
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+F1220 20:24:39.825210  1305 hybrid_clock.cc:208] Too big clock skew is detected: 0.559s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000
+F1220 20:24:39.825241   979 hybrid_clock.cc:208] Too big clock skew is detected: 0.559s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000F1220 20:24:39.825251  1315 hybrid_clock.cc:208] Too big clock skew is detected: 0.556s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000F1220 20:24:39.825274   987 hybrid_clock.cc:208] Too big clock skew is detected: 0.552s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000F1220 20:24:39.825292 00000F1220 20:24:39.825309 clock.cc:208] Too big clock skew is detected: 989 hybrid_clock.cc:208] Too big clock skew is detected: 0.552s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=600000000.552s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000F1220 20:24:39.825630   988 hybrid_clock.cc:208] Too big clock skew is detected: 0.552s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000
+F1220 20:24:39.825241   979 hybrid_clock.cc:208] Too big clock skew is detected: 0.559s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000F1220 20:24:39.825251  1315 hybrid_clock.cc:208] Too big clock skew is detected: 0.556s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000F1220 20:24:39.825274   987 hybrid_clock.cc:208] Too big clock skew is detected: 0.552s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000F1220 20:24:39.825292 00000F1220 20:24:39.825309 clock.cc:208] Too big clock skew is detected: 989 hybrid_clock.cc:208] Too big clock skew is detected: 0.552s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=600000000.552s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000F1220 20:24:39.825630   988 hybrid_clock.cc:208] Too big clock skew is detected: 0.552s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000
+===== yb3 =====
+Log file created at: 2026/12/20 20:24:39
+Current UTC time: 2026/12/20 20:24:39
+Running on machine: yb3
+Application fingerprint: version 2026.1.3.2 build 1 revision ac750ea80499783202963a9b2b02c15a3eb85fc5 build_type RELEASE built at 28 Nov 2026 04:33:47 UTC
+Node information: { hostname: 'yb3', rpc_ip: '172.19.0.6', webserver_ip: '172.19.0.6', uuid: '42edd6dadf214c2b9d43d055b3c7bff7' }
+Running duration (h:mm:ss): 0:16:22
+Log line format: [IWEF]mmdd hh:mm:ss.uuuuuu threadid file:line] msg
+F1220 20:24:39.837598  8410 hybrid_clock.cc:208] Too big clock skew is detected: 0.546s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000FF1220 20:24:39.837611  8412 hybrid_clock.cc:208] Too big clock skew is detected: 0.546s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000

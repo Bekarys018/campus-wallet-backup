@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/user/campus-wallet-backup/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/user/campus-wallet-backup
+plugins: anyio-4.16.0
+collecting ... collected 6 items / 5 deselected / 1 selected
+
+tests/test_integration.py::test_wallet_transfer_and_idempotency PASSED   [100%]
+
+======================= 1 passed, 5 deselected in 0.77s ========================

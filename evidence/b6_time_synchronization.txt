@@ -1,0 +1,22 @@
+Sun Dec 20 20:15:46 UTC 2026
+               Local time: Mon 2026-12-21 01:15:46 +05
+           Universal time: Sun 2026-12-20 20:15:46 UTC
+                 RTC time: Sun 2026-12-20 20:15:46
+                Time zone: Asia/Qyzylorda (+05, +0500)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+       Server: 185.125.190.56 (ntp.ubuntu.com)
+Poll interval: 32s (min: 32s; max 34min 8s)
+         Leap: normal
+      Version: 4
+      Stratum: 2
+    Reference: 1D586304
+    Precision: 1us (-25)
+Root distance: 3.638ms (max: 5s)
+       Offset: -475.498ms
+        Delay: 99.928ms
+       Jitter: 19.393ms
+ Packet count: 271
+    Frequency: +144.202ppm
+tsc

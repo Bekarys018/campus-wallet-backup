@@ -1,0 +1,4 @@
+Tablet Server UUID               RPC Host/Port Heartbeat delay Status   Reads/s  Writes/s Uptime   SST total size  SST uncomp size SST #files      Memory   Broadcast Host/Port 
+d802beef7ac647b292499c7d3ac8b625 yb1:9100 0.89s           ALIVE    0.80     0.00     265      6.29 MB         77.16 MB        6               85.48 MB yb1:9100
+deb31409301a4f01bc6a63b34708b331 yb2:9100 0.89s           ALIVE    0.00     0.00     265      6.22 MB         77.08 MB        5               83.00 MB yb2:9100
+42edd6dadf214c2b9d43d055b3c7bff7 yb3:9100 0.89s           ALIVE    1.60     0.00     266      6.29 MB         77.16 MB        6               81.02 MB yb3:9100

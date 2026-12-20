@@ -1,0 +1,6 @@
+===== yb1 =====
+ysqlsh: error: connection to server at "yb1" (172.19.0.4), port 5433 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+===== yb3 =====
+ysqlsh: error: connection to server at "yb3" (172.19.0.6), port 5433 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?

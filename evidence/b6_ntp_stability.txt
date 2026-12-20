@@ -1,0 +1,60 @@
+===== CHECK 1 | 01:34:34 =====
+       Offset: -492.744ms
+       Jitter: 372.433ms
+ Packet count: 5
+    Frequency: +85.980ppm
+hyperv_clocksource_tsc_page
+===== CHECK 2 | 01:35:03 =====
+       Offset: -495.960ms
+       Jitter: 322.541ms
+ Packet count: 6
+    Frequency: +89.237ppm
+hyperv_clocksource_tsc_page
+===== CHECK 3 | 01:35:33 =====
+       Offset: -490.261ms
+       Jitter: 262.086ms
+ Packet count: 7
+    Frequency: +79.730ppm
+hyperv_clocksource_tsc_page
+===== CHECK 4 | 01:36:02 =====
+       Offset: -492.178ms
+       Jitter: 185.345ms
+ Packet count: 8
+    Frequency: +85.902ppm
+hyperv_clocksource_tsc_page
+===== CHECK 5 | 01:36:32 =====
+       Offset: -492.178ms
+       Jitter: 185.345ms
+ Packet count: 8
+    Frequency: +85.902ppm
+hyperv_clocksource_tsc_page
+===== CHECK 6 | 01:37:02 =====
+       Offset: -490.751ms
+       Jitter: 4.068ms
+ Packet count: 9
+    Frequency: +22.785ppm
+hyperv_clocksource_tsc_page
+===== CHECK 7 | 01:37:31 =====
+       Offset: -488.067ms
+       Jitter: 2.794ms
+ Packet count: 10
+    Frequency: +41.697ppm
+hyperv_clocksource_tsc_page
+===== CHECK 8 | 01:38:01 =====
+       Offset: -488.681ms
+       Jitter: 2.708ms
+ Packet count: 11
+    Frequency: +39.843ppm
+hyperv_clocksource_tsc_page
+===== CHECK 9 | 01:38:31 =====
+       Offset: -502.891ms
+       Jitter: 5.468ms
+ Packet count: 12
+    Frequency: +19.594ppm
+hyperv_clocksource_tsc_page
+===== CHECK 10 | 01:39:00 =====
+       Offset: -544.255ms
+       Jitter: 21.107ms
+ Packet count: 13
+    Frequency: -13.330ppm
+hyperv_clocksource_tsc_page

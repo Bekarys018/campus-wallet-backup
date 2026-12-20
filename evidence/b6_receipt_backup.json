@@ -1,0 +1,19 @@
+{
+  "amount": "10.00",
+  "from_account": "23ca7613-ea01-4b13-b272-0616877b30d4",
+  "ledger": [
+    {
+      "account_id": "d54f99d4-cc7d-4ce9-b434-cf14c7981d0f",
+      "amount": "10.00",
+      "direction": "CREDIT"
+    },
+    {
+      "account_id": "23ca7613-ea01-4b13-b272-0616877b30d4",
+      "amount": "10.00",
+      "direction": "DEBIT"
+    }
+  ],
+  "run_id": "CWFB-BEKARYS-RUN01",
+  "to_account": "d54f99d4-cc7d-4ce9-b434-cf14c7981d0f",
+  "transfer_id": "57325692-6969-42e6-bce2-293520378d72"
+}

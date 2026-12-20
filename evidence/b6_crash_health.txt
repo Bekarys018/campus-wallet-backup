@@ -1,0 +1,30 @@
+===== 00:50:16 =====
+{"status":"ok","run_id":"CWFB-BEKARYS-RUN01"}
+HTTP_STATUS=200
+===== 00:50:19 =====
+{"status":"ok","run_id":"CWFB-BEKARYS-RUN01"}
+HTTP_STATUS=200
+===== 00:50:22 =====
+{"status":"ok","run_id":"CWFB-BEKARYS-RUN01"}
+HTTP_STATUS=200
+===== 00:50:25 =====
+{"status":"ok","run_id":"CWFB-BEKARYS-RUN01"}
+HTTP_STATUS=200
+===== 00:50:28 =====
+{"status":"ok","run_id":"CWFB-BEKARYS-RUN01"}
+HTTP_STATUS=200
+===== 00:50:31 =====
+{"status":"ok","run_id":"CWFB-BEKARYS-RUN01"}
+HTTP_STATUS=200
+===== 00:50:34 =====
+{"status":"ok","run_id":"CWFB-BEKARYS-RUN01"}
+HTTP_STATUS=200
+===== 00:50:37 =====
+{"status":"ok","run_id":"CWFB-BEKARYS-RUN01"}
+HTTP_STATUS=200
+===== 00:50:40 =====
+{"status":"ok","run_id":"CWFB-BEKARYS-RUN01"}
+HTTP_STATUS=200
+===== 00:50:43 =====
+{"status":"ok","run_id":"CWFB-BEKARYS-RUN01"}
+HTTP_STATUS=200

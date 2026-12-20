@@ -1,0 +1,8 @@
+SERVICE           STATUS
+api               Up About an hour (healthy)
+backup-worker-1   Up 26 minutes
+backup-worker-2   Up 26 minutes
+minio             Up 2 hours
+yb1               Up 2 hours
+yb2               Exited (137) Less than a second ago
+yb3               Up 2 hours

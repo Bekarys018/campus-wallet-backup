@@ -1,0 +1,24 @@
+Sun Dec 20 20:33:23 UTC 2026
+===== CLOCKSOURCE =====
+hyperv_clocksource_tsc_page
+===== TIME STATUS =====
+               Local time: Mon 2026-12-21 01:33:23 +05
+           Universal time: Sun 2026-12-20 20:33:23 UTC
+                 RTC time: Sun 2026-12-20 20:33:23
+                Time zone: Asia/Qyzylorda (+05, +0500)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+       Server: 185.125.190.57 (ntp.ubuntu.com)
+Poll interval: 32s (min: 32s; max 34min 8s)
+         Leap: normal
+      Version: 4
+      Stratum: 2
+    Reference: 1D586304
+    Precision: 1us (-25)
+Root distance: 4.219ms (max: 5s)
+       Offset: -492.670ms
+        Delay: 101.299ms
+       Jitter: 456.129ms
+ Packet count: 3
+    Frequency: +74.141ppm

@@ -1,0 +1,2 @@
+{"detail":"Dependency unavailable: OperationalError"}
+HTTP_STATUS=503

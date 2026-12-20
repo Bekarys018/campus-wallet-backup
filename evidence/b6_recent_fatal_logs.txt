@@ -1,0 +1,22 @@
+===== yb1 =====
+-rw-r--r-- 1 yugabyte users  852 Dec 20 19:53 yb-tserver.FATAL.details.2026-12-20T19_53_56.pid98186.txt
+-rw-r--r-- 1 yugabyte users  818 Dec 20 19:53 yb-tserver.yb1.yugabyte.log.FATAL.20261220-195356.98186
+lrwxrwxrwx 1 yugabyte users   55 Dec 20 19:53 yb-tserver.FATAL -> yb-tserver.yb1.yugabyte.log.FATAL.20261220-195356.98186
+-rw-r--r-- 1 yugabyte users  868 Dec 20 19:35 yb-tserver.FATAL.details.2026-12-20T19_35_24.pid95716.txt
+-rw-r--r-- 1 yugabyte users 2264 Dec 20 19:35 yb-tserver.yb1.yugabyte.log.FATAL.20261220-193524.95716
+-rw-r--r-- 1 yugabyte users  868 Dec 20 19:33 yb-tserver.FATAL.details.2026-12-20T19_33_17.pid94971.txt
+-rw-r--r-- 1 yugabyte users  654 Dec 20 19:33 yb-tserver.yb1.yugabyte.log.FATAL.20261220-193317.94971
+-rw-r--r-- 1 yugabyte users  943 Dec 20 19:32 yb-tserver.FATAL.details.2026-12-20T19_32_46.pid93571.txt
+-rw-r--r-- 1 yugabyte users 2266 Dec 20 19:32 yb-tserver.yb1.yugabyte.log.FATAL.20261220-193246.93571
+-rw-r--r-- 1 yugabyte users  943 Dec 20 19:31 yb-tserver.FATAL.details.2026-12-20T19_31_42.pid92239.txt
+===== yb3 =====
+-rw-r--r-- 1 yugabyte users  868 Dec 20 19:53 yb-tserver.FATAL.details.2026-12-20T19_53_56.pid7287.txt
+-rw-r--r-- 1 yugabyte users 1461 Dec 20 19:53 yb-tserver.yb3.yugabyte.log.FATAL.20261220-195356.7287
+lrwxrwxrwx 1 yugabyte users   54 Dec 20 19:53 yb-tserver.FATAL -> yb-tserver.yb3.yugabyte.log.FATAL.20261220-195356.7287
+-rw-r--r-- 1 yugabyte users  868 Dec 20 19:35 yb-tserver.FATAL.details.2026-12-20T19_35_24.pid7041.txt
+-rw-r--r-- 1 yugabyte users  960 Dec 20 19:35 yb-tserver.yb3.yugabyte.log.FATAL.20261220-193524.7041
+-rw-r--r-- 1 yugabyte users  868 Dec 20 19:34 yb-tserver.FATAL.details.2026-12-20T19_34_53.pid6773.txt
+-rw-r--r-- 1 yugabyte users 1138 Dec 20 19:34 yb-tserver.yb3.yugabyte.log.FATAL.20261220-193453.6773
+-rw-r--r-- 1 yugabyte users  852 Dec 20 19:33 yb-tserver.FATAL.details.2026-12-20T19_33_49.pid6497.txt
+-rw-r--r-- 1 yugabyte users  654 Dec 20 19:33 yb-tserver.yb3.yugabyte.log.FATAL.20261220-193349.6497
+-rw-r--r-- 1 yugabyte users  868 Dec 20 19:33 yb-tserver.FATAL.details.2026-12-20T19_33_17.pid6229.txt

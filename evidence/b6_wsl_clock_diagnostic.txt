@@ -1,0 +1,30 @@
+       Server: 185.125.190.56 (ntp.ubuntu.com)
+Poll interval: 32s (min: 32s; max 34min 8s)
+         Leap: normal
+      Version: 4
+      Stratum: 2
+    Reference: 1D586304
+    Precision: 1us (-25)
+Root distance: 3.974ms (max: 5s)
+       Offset: -468.211ms
+        Delay: 109.127ms
+       Jitter: 27.094ms
+ Packet count: 296
+    Frequency: +36.541ppm
+===== CURRENT CLOCKSOURCE =====
+tsc
+===== AVAILABLE CLOCKSOURCES =====
+tsc hyperv_clocksource_tsc_page hyperv_clocksource_msr acpi_pm 
+===== CLOCK ERRORS =====
+[Sun Dec 20 22:50:06 2026] clocksource: hyperv_clocksource_tsc_page: mask: 0xffffffffffffffff max_cycles: 0x24e6a1710, max_idle_ns: 440795202120 ns
+[Sun Dec 20 22:50:06 2026] clocksource: hyperv_clocksource_msr: mask: 0xffffffffffffffff max_cycles: 0x24e6a1710, max_idle_ns: 440795202120 ns
+[Sun Dec 20 22:50:06 2026] tsc: Detected 2496.000 MHz processor
+[Sun Dec 20 22:50:06 2026] TSC deadline timer available
+[Sun Dec 20 22:50:06 2026] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+[Sun Dec 20 22:50:06 2026] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x23fa772cf26, max_idle_ns: 440795269835 ns
+[Sun Dec 20 22:50:06 2026] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[Sun Dec 20 22:50:06 2026] clocksource: Switched to clocksource tsc-early
+[Sun Dec 20 22:50:06 2026] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[Sun Dec 20 22:50:06 2026] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x23fa772cf26, max_idle_ns: 440795269835 ns
+[Sun Dec 20 22:50:06 2026] clocksource: Switched to clocksource tsc
+[Sun Dec 20 23:22:26 2026] Adjusting tsc more than 11% (5979366 vs 7461021)

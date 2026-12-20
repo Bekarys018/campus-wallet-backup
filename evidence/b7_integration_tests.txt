@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/user/campus-wallet-backup/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/user/campus-wallet-backup
+plugins: anyio-4.16.0
+collecting ... collected 6 items
+
+tests/test_integration.py::test_health PASSED                            [ 16%]
+tests/test_integration.py::test_wallet_transfer_and_idempotency FAILED   [ 33%]
+tests/test_integration.py::test_two_ledger_entries PASSED                [ 50%]
+tests/test_integration.py::test_insufficient_balance PASSED              [ 66%]
+tests/test_integration.py::test_receipt_is_backed_up PASSED              [ 83%]
+tests/test_integration.py::test_upload_backup_loss_and_restore PASSED    [100%]
+
+=================================== FAILURES ===================================
+_____________________ test_wallet_transfer_and_idempotency _____________________
+
+wallet = ('5756bd0e-4f46-41ec-8c37-d3c68f1ac059', '56755326-48fc-435b-ae15-3eaff68e2a3e')
+
+    def test_wallet_transfer_and_idempotency(wallet):
+        sender, receiver = wallet
+        key = f"test-{uuid.uuid4()}"
+        first = transfer(sender, receiver, 25, key)
+        second = transfer(sender, receiver, 25, key)
+>       assert first.status_code == 201 and second.status_code == 200
+E       assert (201 == 201 and 201 == 200)
+E        +  where 201 = <Response [201 Created]>.status_code
+E        +  and   201 = <Response [201 Created]>.status_code
+
+tests/test_integration.py:54: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_integration.py::test_wallet_transfer_and_idempotency - asse...
+========================= 1 failed, 5 passed in 7.36s ==========================

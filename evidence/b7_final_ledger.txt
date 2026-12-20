@@ -1,0 +1,5 @@
+ debit_count | credit_count | total_debit | total_credit 
+-------------+--------------+-------------+--------------
+          10 |           10 |      206.00 |       206.00
+(1 row)
+

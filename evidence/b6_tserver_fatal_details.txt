@@ -1,0 +1,13 @@
+F20261220 19:53:56 /share/jenkins/workspace/github-yugabyte-db-alma8-master-clang21-release/yugabyte-db/src/yb/server/hybrid_clock.cc:208] Too big clock skew is detected: 0.513s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000
+    @     0x610138ac4b17  google::LogMessage::SendToLog()
+    @     0x610138ac21bb  google::LogMessage::Flush()
+    @     0x6101351a1339  google::LogMessageFatal::~LogMessageFatal()
+    @     0x610138cc5a33  yb::server::HybridClock::NowRange()
+    @     0x610138b505f7  yb::rpc::Poller::Poll()
+    @     0x610138b504ea  yb::rpc::ScheduledTask<>::Run()
+    @     0x610138baf6ba  boost::asio::detail::scheduler::run()
+    @     0x6101351a78c2  yb::rpc::IoThreadPool::Impl::Execute()
+    @     0x610138b83375  yb::Thread::SuperviseThread()
+    @     0x72861415d8c1  start_thread
+    @     0x7286141dc8e4  __GI___clone
+

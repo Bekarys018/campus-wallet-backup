@@ -1,0 +1,24 @@
+SERVICE           STATUS
+api               Up About a minute (healthy)
+backup-worker-1   Up About a minute
+backup-worker-2   Up About a minute
+minio             Up About a minute
+yb1               Up About a minute
+yb2               Up About a minute
+yb3               Up About a minute
+{"status":"ok","run_id":"CWFB-BEKARYS-RUN01"}
+HTTP_STATUS=200
+            owner_name             | balance 
+-----------------------------------+---------
+ race-poor-CWFB-BEKARYS-RUN01      |   20.00
+ race-receiver2-CWFB-BEKARYS-RUN01 |    0.00
+ Bob-CWFB-BEKARYS-RUN01            |  135.00
+ race-receiver1-CWFB-BEKARYS-RUN01 |   80.00
+ Bekarys-CWFB-BEKARYS-RUN01        |  965.00
+(5 rows)
+
+ total_balance 
+---------------
+       1200.00
+(1 row)
+

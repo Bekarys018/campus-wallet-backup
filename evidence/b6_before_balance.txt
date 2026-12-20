@@ -1,0 +1,5 @@
+ total_accounts | total_balance 
+----------------+---------------
+              5 |       1200.00
+(1 row)
+

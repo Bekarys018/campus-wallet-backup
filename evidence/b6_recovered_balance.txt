@@ -1,0 +1,14 @@
+            owner_name             | balance 
+-----------------------------------+---------
+ Bekarys-CWFB-BEKARYS-RUN01        |  965.00
+ Bob-CWFB-BEKARYS-RUN01            |  135.00
+ race-poor-CWFB-BEKARYS-RUN01      |   20.00
+ race-receiver1-CWFB-BEKARYS-RUN01 |   80.00
+ race-receiver2-CWFB-BEKARYS-RUN01 |    0.00
+(5 rows)
+
+ total_accounts | total_balance 
+----------------+---------------
+              5 |       1200.00
+(1 row)
+

@@ -1,0 +1,5 @@
+ total_accounts | total_balance | minimum_balance 
+----------------+---------------+-----------------
+             13 |       4370.00 |            0.00
+(1 row)
+

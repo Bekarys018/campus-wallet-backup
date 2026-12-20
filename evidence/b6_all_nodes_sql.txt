@@ -1,0 +1,18 @@
+===== yb1 =====
+ total_accounts | total_balance 
+----------------+---------------
+              5 |       1200.00
+(1 row)
+
+===== yb2 =====
+ total_accounts | total_balance 
+----------------+---------------
+              5 |       1200.00
+(1 row)
+
+===== yb3 =====
+ total_accounts | total_balance 
+----------------+---------------
+              5 |       1200.00
+(1 row)
+

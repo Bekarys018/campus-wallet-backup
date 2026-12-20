@@ -1,0 +1,12 @@
+===== yb1 =====
+-rw-r--r-- 1 yugabyte users  852 Dec 20 20:24 yb-tserver.FATAL.details.2026-12-20T20_24_39.pid119745.txt
+-rw-r--r-- 1 yugabyte users 1297 Dec 20 20:24 yb-tserver.yb1.yugabyte.log.FATAL.20261220-202439.119745
+lrwxrwxrwx 1 yugabyte users   56 Dec 20 20:24 yb-tserver.FATAL -> yb-tserver.yb1.yugabyte.log.FATAL.20261220-202439.119745
+===== yb2 =====
+-rw-r--r-- 1 yugabyte users  852 Dec 20 20:24 yb-tserver.FATAL.details.2026-12-20T20_24_39.pid977.txt
+-rw-r--r-- 1 yugabyte users 3525 Dec 20 20:24 yb-tserver.yb2.yugabyte.log.FATAL.20261220-202439.977
+lrwxrwxrwx 1 yugabyte users   53 Dec 20 20:24 yb-tserver.FATAL -> yb-tserver.yb2.yugabyte.log.FATAL.20261220-202439.977
+===== yb3 =====
+-rw-r--r-- 1 yugabyte users  868 Dec 20 20:24 yb-tserver.FATAL.details.2026-12-20T20_24_39.pid8400.txt
+-rw-r--r-- 1 yugabyte users  816 Dec 20 20:24 yb-tserver.yb3.yugabyte.log.FATAL.20261220-202439.8400
+lrwxrwxrwx 1 yugabyte users   54 Dec 20 20:24 yb-tserver.FATAL -> yb-tserver.yb3.yugabyte.log.FATAL.20261220-202439.8400

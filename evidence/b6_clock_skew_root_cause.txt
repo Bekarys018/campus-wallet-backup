@@ -1,0 +1,4 @@
+===== yb1 =====
+F1220 20:08:14.701066 111217 hybrid_clock.cc:208] Too big clock skew is detected: 0.502s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000
+===== yb3 =====
+F1220 20:08:14.691756  7946 hybrid_clock.cc:208] Too big clock skew is detected: 0.516s, while max allowed is: 0.500s; clock_skew_force_crash_bound_usec=60000000

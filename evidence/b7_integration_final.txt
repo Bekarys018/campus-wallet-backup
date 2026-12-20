@@ -1,0 +1,15 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/user/campus-wallet-backup/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/user/campus-wallet-backup
+plugins: anyio-4.16.0
+collecting ... collected 6 items
+
+tests/test_integration.py::test_health PASSED                            [ 16%]
+tests/test_integration.py::test_wallet_transfer_and_idempotency PASSED   [ 33%]
+tests/test_integration.py::test_two_ledger_entries PASSED                [ 50%]
+tests/test_integration.py::test_insufficient_balance PASSED              [ 66%]
+tests/test_integration.py::test_receipt_is_backed_up PASSED              [ 83%]
+tests/test_integration.py::test_upload_backup_loss_and_restore PASSED    [100%]
+
+============================== 6 passed in 7.37s ===============================
