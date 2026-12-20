@@ -1,0 +1,31 @@
+         owner_name         | balance 
+----------------------------+---------
+ Bob-CWFB-BEKARYS-RUN01     |  285.00
+ Bekarys-CWFB-BEKARYS-RUN01 |  815.00
+(2 rows)
+
+ accounts | total_balance | minimum_balance 
+----------+---------------+-----------------
+       13 |       4370.00 |            0.00
+(1 row)
+
+ transfers 
+-----------
+       160
+(1 row)
+
+ ledger_entries 
+----------------
+            320
+(1 row)
+
+ direction | count |  sum   
+-----------+-------+--------
+ DEBIT     |   160 | 356.00
+ CREDIT    |   160 | 356.00
+(2 rows)
+
+ run_id | idempotency_key | count 
+--------+-----------------+-------
+(0 rows)
+
