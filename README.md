@@ -214,3 +214,32 @@ The integration tests create additional test accounts,
 transfers and files. Database counts may increase after
 another test run.
 
+
+## B9 - Load Testing Results
+
+| Concurrency | Requests | RPS | Median (ms) | P95 (ms) | Errors |
+|---|---|---|---|---|---|
+| 1 | 50 | 2.50 | 379.90 | 550.98 | 0 |
+| 5 | 50 | 8.67 | 521.71 | 764.82 | 0 |
+| 10 | 50 | 9.12 | 928.42 | 2171.72 | 0 |
+
+All 150 load test requests completed successfully.
+
+### Post-load Database Integrity
+
+- Accounts: 13
+- Total balance: 4370.00
+- Minimum balance: 0.00
+- Transfers: 160
+- Ledger entries: 320
+- Total DEBIT: 356.00
+- Total CREDIT: 356.00
+- Duplicate idempotency keys: 0
+
+The total wallet balance remained unchanged.
+No duplicate transfers or negative balances were detected.
+
+Throughput increased from 2.50 to 9.12 requests per second.
+Higher concurrency increased response latency.
+
+Result: PASS.
