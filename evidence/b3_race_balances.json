@@ -1,0 +1,27 @@
+[
+    {
+        "account_id": "23ca7613-ea01-4b13-b272-0616877b30d4",
+        "owner_name": "Bekarys-CWFB-BEKARYS-RUN01",
+        "balance": "975.00"
+    },
+    {
+        "account_id": "d54f99d4-cc7d-4ce9-b434-cf14c7981d0f",
+        "owner_name": "Bob-CWFB-BEKARYS-RUN01",
+        "balance": "125.00"
+    },
+    {
+        "account_id": "2f09254f-35c3-49b6-9b9f-ddbc313c0a53",
+        "owner_name": "race-poor-CWFB-BEKARYS-RUN01",
+        "balance": "20.00"
+    },
+    {
+        "account_id": "4c1202c0-fc16-444e-a7fc-bd93eb015e66",
+        "owner_name": "race-receiver1-CWFB-BEKARYS-RUN01",
+        "balance": "80.00"
+    },
+    {
+        "account_id": "185d8ff0-e000-4384-93e3-4918185cb2f4",
+        "owner_name": "race-receiver2-CWFB-BEKARYS-RUN01",
+        "balance": "0.00"
+    }
+]
