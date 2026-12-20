@@ -1,0 +1,49 @@
+Student: Abdulla Bekarys
+Course: CSS4004 Distributed and Cloud Computing
+Project: Campus Wallet, Receipt Backup and Recovery
+RUN_ID: CWFB-BEKARYS-RUN01
+Repository: https://github.com/Bekarys018/campus-wallet-backup
+Implementation commit: 90f421c64d95dddc98fa1db2261e19d179137e1a
+
+Host OS: Windows 11 / Ubuntu 24.04 WSL2
+CPU: 12 logical processors
+Docker: Docker version 29.10.1, build c48360f
+Compose: Docker Compose version v5.8.1
+
+Database: YugabyteDB 2026.1.3.2-b1
+Database nodes: 3
+Replication factor: 3
+Backup workers: 2
+Object storage: MinIO
+
+B1: Passed
+B2: Passed
+B3: Passed
+B4: Passed
+B5: Passed
+B6: Partial success due to WSL2 clock skew
+B7: 6/6 integration tests passed
+B8: Application redeployment persistence passed
+B9: 150/150 successful load test requests
+
+Concurrency 1: 2.50 RPS
+Concurrency 5: 8.67 RPS
+Concurrency 10: 9.12 RPS
+
+Final measured accounts: 13
+Total balance: 4370.00
+Transfers: 160
+Ledger entries: 320
+Total debit: 356.00
+Total credit: 356.00
+Duplicate idempotency keys: 0
+
+Limitations:
+Sustained database availability during node failure
+was not conclusively demonstrated.
+Full redeployment from a clean tagged checkout
+was not verified.
+All containers run on one physical host.
+
+AI assistance: Troubleshooting, command guidance
+and documentation.
