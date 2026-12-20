@@ -1,0 +1,19 @@
+{
+    "file": {
+        "file_id": "0d9eddeb-21ec-4a83-87ee-fd0ac7711b62",
+        "run_id": "CWFB-BEKARYS-RUN01",
+        "owner_name": "lease-test",
+        "original_name": "b5-lease-retry.txt",
+        "file_kind": "UPLOAD",
+        "transfer_id": null,
+        "sha256": "07541af2885df561c6b513d30ec48ca544032ab69e7158c0c3b6ebb86ce3d531",
+        "size_bytes": 73,
+        "status": "BACKED_UP"
+    },
+    "backup_job": {
+        "status": "VERIFIED",
+        "worker_id": "worker-2",
+        "attempts": 2,
+        "last_error": null
+    }
+}
