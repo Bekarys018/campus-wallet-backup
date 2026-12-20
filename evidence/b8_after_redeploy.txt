@@ -1,0 +1,25 @@
+ accounts | total_balance 
+----------+---------------
+       13 |       4370.00
+(1 row)
+
+ transfers 
+-----------
+        10
+(1 row)
+
+ ledger_entries 
+----------------
+             20
+(1 row)
+
+ files 
+-------
+    18
+(1 row)
+
+ backup_jobs 
+-------------
+          18
+(1 row)
+
