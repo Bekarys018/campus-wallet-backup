@@ -1,0 +1,12 @@
+[
+    {
+        "account_id": "23ca7613-ea01-4b13-b272-0616877b30d4",
+        "owner_name": "Bekarys-CWFB-BEKARYS-RUN01",
+        "balance": "1000.00"
+    },
+    {
+        "account_id": "d54f99d4-cc7d-4ce9-b434-cf14c7981d0f",
+        "owner_name": "Bob-CWFB-BEKARYS-RUN01",
+        "balance": "100.00"
+    }
+]

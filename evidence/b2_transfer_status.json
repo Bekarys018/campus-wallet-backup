@@ -1,0 +1,20 @@
+{
+    "transfer_id": "4690d032-4f4c-40e3-a611-f8acddc278ae",
+    "run_id": "CWFB-BEKARYS-RUN01",
+    "idempotency_key": "pay-CWFB-BEKARYS-RUN01-001",
+    "from_account": "23ca7613-ea01-4b13-b272-0616877b30d4",
+    "to_account": "d54f99d4-cc7d-4ce9-b434-cf14c7981d0f",
+    "amount": "25.00",
+    "status": "RECEIPT_READY",
+    "receipt": {
+        "file_id": "dbf94c1b-567c-42af-bd09-fdab36ee0ff8",
+        "run_id": "CWFB-BEKARYS-RUN01",
+        "owner_name": "wallet-service",
+        "original_name": "receipt-4690d032-4f4c-40e3-a611-f8acddc278ae.json",
+        "file_kind": "RECEIPT",
+        "transfer_id": "4690d032-4f4c-40e3-a611-f8acddc278ae",
+        "sha256": "b4b0c288e8123db0a7bedcf4942ec9495dd14acb7a2d2a2738548ac69d0da011",
+        "size_bytes": 497,
+        "status": "BACKED_UP"
+    }
+}
